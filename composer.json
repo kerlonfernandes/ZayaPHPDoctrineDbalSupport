@@ -1,0 +1,14 @@
+{
+    "name": "kerlonfernandes/zayaphp-doctrine-dbal-support",
+    "description": "Metapackage: Doctrine DBAL + Doctrine Migrations para projectos ZayaPHP (repo https://github.com/kerlonfernandes/ZayaPHPDoctrineDbalSupport).",
+    "type": "metapackage",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4",
+        "doctrine/dbal": "^4.0",
+        "doctrine/migrations": "^3.9"
+    },
+    "suggest": {
+        "doctrine/orm": "Opcional no API: composer run orm:install"
+    }
+}
